@@ -5,6 +5,7 @@ Anotações e exercícios práticos sobre Git e fluxo de trabalho colaborativo c
 ## Conteúdo
 
 - [Fluxo com branches e pull requests](notas/01-fluxo-com-prs.md)
+- [Pair programming e coautoria de commits](notas/02-pair-programming.md)
 
 ## Objetivo
 
